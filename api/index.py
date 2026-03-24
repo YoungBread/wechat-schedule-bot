@@ -15,7 +15,7 @@ app = Flask(__name__)
 CORP_ID = "wwa3b3f65345ab00ce"
 AGENT_ID = 1000004
 SECRET = "CyBFLqv3suMiMnmFhT27t1y3A3VM8Ya5NUYGkI-MEmA"
-TOKEN = "schedule_token_2026"
+TOKEN = "scheduletoken2026"
 
 # 日程文件路径（Vercel 环境使用临时存储，实际使用需配合外部存储）
 # 这里使用一个简单的方案：通过 Webhook 发送确认，日程存储在本地文件
